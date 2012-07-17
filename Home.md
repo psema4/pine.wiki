@@ -28,4 +28,4 @@ Pine's goal is to provide a game console for HTML 5 games.
 
 ##. Development Environment
 
-For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).
+For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).  Hopefully we can get this to run on [OS X with emulated ARM hardware](http://igor.gold.ac.uk/~mas01mjy/wp/?p=95).
