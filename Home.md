@@ -25,3 +25,7 @@ Pine's goal is to provide a game console for HTML 5 games.
   * __Linux__: Going to first try the [Debian "squeeze"](http://www.raspberrypi.org/downloads) distro recommended on the Raspberry Pi site.  Also going to look at [Raspbian](http://www.raspbian.org/).
   * __Node__: [Confirmed to run](http://elinux.org/RPi_Programming) on the Raspberry Pi.
   * __Chromium__: Looks like it [should run](http://myraspberrypiexperience.blogspot.co.uk/p/chromium-browser.html).
+
+##. Development Environment
+
+For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).
