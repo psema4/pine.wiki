@@ -1,1 +1,27 @@
-Welcome to the pine wiki!
+# Project Pine
+
+## An open source HTML 5 game console
+
+Pine's goal is to provide a game console for HTML 5 games.
+
+## Technical stack
+
+  * [Raspberry Pi](http://www.raspberrypi.org/)
+  * Linux
+  * [Google Chromium](http://www.chromium.org/)
+  * [NodeJS](http://nodejs.org/)
+  
+## Plan
+
+  1. Research technical feasibility
+  2. Set up development environment
+  3. Emulate software environment on X86 (for easier development)
+  4. Run software on Raspberry Pi Hardware
+
+## 1. Technical Feasibility
+
+  Raspberry Pi runs on ARM architecture, so the stack needs to be compatible with it.
+
+  * __Linux__: Going to first try the [Debian "squeeze"](http://www.raspberrypi.org/downloads) distro recommended on the Raspberry Pi site.  Also going to look at [Raspbian](http://www.raspbian.org/).
+  * __Node__: [Confirmed to run](http://elinux.org/RPi_Programming) on the Raspberry Pi.
+  * __Chromium__: Looks like it [should run](http://myraspberrypiexperience.blogspot.co.uk/p/chromium-browser.html).
