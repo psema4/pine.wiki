@@ -26,6 +26,6 @@ Pine's goal is to provide a game console for HTML 5 games.
   * __Node__: [Confirmed to run](http://elinux.org/RPi_Programming) on the Raspberry Pi.
   * __Chromium__: Looks like it [should run](http://myraspberrypiexperience.blogspot.co.uk/p/chromium-browser.html).
 
-##. Development Environment
+## 2. Development Environment
 
 For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).  Hopefully we can get this to run on [OS X with emulated ARM hardware](http://igor.gold.ac.uk/~mas01mjy/wp/?p=95).
