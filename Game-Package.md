@@ -1,10 +1,10 @@
- ## What is a Package?
+## What is a Package?
 
 The idea is to have a game described by it's associated package. This should be a simple JSON file containing some or all available fields to fully describe a game. The initial download of a game package will be directly from the [Marketplace](https://github.com/jeremyckahn/pine/wiki/Marketplace). After initial download the local process on each Pine will be able to hit the Marketplace API to get the most recent package for a game and then determine if there are available updates that need downloaded.
 
 ## Package Structure
 disclaimer: I'm imagining this being stored using Mongo so id's I'm calling String's because they are hash's and anywhere that another schema will come into play I'm using the [Schema] notation that [mongoosejs](http://mongoosejs.com) uses.
-
+<pre>
 {
   name: String
   developer_id: String
@@ -36,3 +36,4 @@ disclaimer: I'm imagining this being stored using Mongo so id's I'm calling Stri
   achievements: [AchievementSchema]
   leaderboards: [LeaderboardSchema]
 }
+</pre>
