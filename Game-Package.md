@@ -19,7 +19,7 @@ disclaimer: I'm imagining this being stored using Mongo so id's I'm calling Stri
     description: String
     marketplace_url: String 
     version: Float
-    rating:[RatingSchema]
+    ratings:[RatingSchema]
   }
   media: {
     images: {
