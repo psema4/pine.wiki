@@ -4,7 +4,7 @@
 
 Pine's goal is to provide a game console for HTML 5 games.
 
-Discourse is welcome and encouraged.  Please direct any discussion to the [Google Group](https://groups.google.com/forum/#!forum/pine-discuss).
+Discourse is welcome and encouraged.  __Please direct any discussion to the [Google Group](https://groups.google.com/forum/#!forum/pine-discuss)__.
 
 ## Technical stack
 
