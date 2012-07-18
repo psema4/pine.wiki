@@ -1,4 +1,4 @@
-This document is going to be a brain dump of some systems I think Pine will need to run. Consider these just high level ideas and then separate documents can be created to expand on each.
+This is going to be a brain dump of some systems we think Pine will need to run. Consider these just high level ideas and then separate pages can be created to expand on each.
 
 ## Local Storage
 
