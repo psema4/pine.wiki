@@ -19,6 +19,7 @@ disclaimer: I'm imagining this being stored using Mongo so id's I'm calling Stri
     description: String
     marketplace_url: String 
     version: Float
+    rating:[RatingSchema]
   }
   media: {
     images: {
@@ -37,3 +38,6 @@ disclaimer: I'm imagining this being stored using Mongo so id's I'm calling Stri
   leaderboards: [LeaderboardSchema]
 }
 </pre>
+
+## Rating
+This may be a big enough topic to warrant another page, but I just want to outline it for now. The rating should contain a unique identifier (probably a letter or 2), a short description and some sort of identifiable image. I don't see any reason why a game can't have multiple ratings attached to it (for example gore & sex could be 2 ratings in our system, vs just getting an R or MA). This will allow us to do content filters easier for parental blocking if necessary. 
