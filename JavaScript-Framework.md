@@ -22,8 +22,8 @@ A wrapper or fork of [Socket.IO](http://socket.io/) might be all that's necessar
 
 ## Server asset management
 
-We need do develop a standardized convention for organizing assets that will work with this.
+We need to develop a standardized convention for organizing assets that will work with this.  This can be very lightweight.
 
 ## Client asset management
 
-Spriting may not be necessary since everything is local, but there should be an API for easily loading images.  Also, we need audio playback APIs.  A script loader probably won't be necessary.
+Spriting may not be necessary since everything is local, but there should be an API for easily loading images.  Also, we need audio playback APIs.  A script loader probably won't be necessary.  Most of what this API needs to do has already been done, so we should work to wrap existing libraries in a convenient way.
