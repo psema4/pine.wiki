@@ -2,7 +2,9 @@
 
 ## An open source HTML 5 game console
 
-Pine's goal is to provide a game console platform for HTML 5 games.
+Pine's goal is to provide a game console platform for HTML 5 games.  
+
+[Learn more about the project expectations](https://github.com/jeremyckahn/pine/wiki/Project-Expectations).
 
 Discourse is welcome and encouraged.  __Please direct any discussion to the [Google Group](https://groups.google.com/forum/#!forum/pine-discuss)__.
 
