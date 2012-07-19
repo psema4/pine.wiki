@@ -6,9 +6,12 @@ This structure is an extension of the structure in the [Game Package](https://gi
 {
   title: String
   description: String
-  id: String // An id defined by the developer to identify the achievement within code
   display: Number // Configure how the achievement is seen when it is still locked
   icon: String // This points to a URL or local path
+  status : {
+    progress: Number
+    goal: Number
+  }
 }
 </pre>
 ### display
@@ -22,6 +25,9 @@ This number is a result of combining the following bit masks:
 Example: `3` (`1 | 2`) shows the icon and the title when the achievement is locked
 
 When the achievements are declared in JSON this property is a string and can have one of the following values: `icon`, `title`, `description`, `icon_and_title`, `title_and_description`, `icon_and_description`, `icon_and_title_and_description`. The property defaults to `icon_and_title_and_description`
+
+### status
+This object represents how close to completion the player is for the given achievement. The ratio of `progress` to `goal` represents how close to completing the goal the player is (this could be represented by a progress bar on the achievements page). An achievement that occurs after one event should have a goal of `1`.
 
 ## API
 ...
