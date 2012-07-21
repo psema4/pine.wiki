@@ -38,3 +38,60 @@ The point of providing a separate schema for columns is to make them as flexible
 1. Types will be predefined and provided in the libraries. The purpose of specifying a type is to make sorting easier on the API. Types will be: String, Number
 
 2. The point of a formatter is to alter output. Some of these could be provided in the Libraries (such as adding comma's to numbers) but these can also be custom functions the developers create for special fields. 
+
+## Example
+
+For clarification purposes, here is an example leaderboard definition based on Twitter stats.
+
+<pre>
+{
+  title: 'Twitter Leaders',
+  slug: 'twitter_leaders',
+  online_enabled: true,
+  limit: 100,
+  columns: [
+    {
+      title: 'Username',
+      type: Leaderboards.ColumnTypes.String,
+      sortable: true
+    },
+    {
+      title: 'Tweets',
+      type: Leaderboards.ColumnTypes.Number,
+      sortable: true,
+      formatter: Leaderboards.Formatters.NumberFormat
+    },
+    {
+      title: 'Followers',
+      type: Leaderboards.ColumnTypes.Number,
+      sortable: true,
+      formatter: Leaderboards.Formatters.NumberFormat
+    },
+    {
+      title: 'Following',
+      type: Leaderboards.ColumnTypes.Number,
+      sortable: true,
+      formatter: Leaderboards.Formatters.NumberFormat
+    },
+    {
+      title: 'Latest Tweet',
+      type: Leaderboards.ColumnTypes.Date,
+      sortable: false,
+      formatter: function(date){
+        var months = custom_months || ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+            ,days = custom_days || ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+        ;
+
+        return days[date.getDay()] + ', ' + months[date.getMonth()] + ' ' + date.getDate() + ', ' + date.getYear();
+      }
+    }
+  ]
+}
+</pre>
+
+If a developer didn't want to take advantage of the formatters or smart sorting (for fields like dates) then the columns definition could be simplified down to:
+<pre>
+columns: ['Username', 'Tweets', 'Followers', 'Following', 'Latest Tweet'] 
+</pre>
+
+A-Z style sorting could still be automatically applied across all columns with this, but all formatting would need done by the developer when they submit scores.
