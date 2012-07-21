@@ -6,7 +6,7 @@ Currently investigating Linux options.  Looking into [Arch Linux](http://www.arc
 
 ## Development environment
 
-Currently working to emulate Raspberry Pi hardware on OS X.  Found [this article](http://igor.gold.ac.uk/~mas01mjy/wp/?p=95), but it seems painful and not beginner friendly.  Trying to find a simpler solution.
+Currently working to emulate Raspberry Pi hardware on OS X.  Found [this article](http://igor.gold.ac.uk/~mas01mjy/wp/?p=95), but it seems painful and not beginner friendly.  Trying to find a simpler solution.  [Started a QEMU thread](http://www.raspberrypi.org/phpBB3/viewtopic.php?f=31&t=12048&e=0) on the RPi message boards for help.
 
 ## Ecosystem
 
