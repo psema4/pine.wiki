@@ -30,11 +30,11 @@ The point of providing a separate schema for columns is to make them as flexible
 {
   title: String
   sortable: Boolean
-  type*: String
-  formatter**: Function
+  type(1): String
+  formatter(2): Function
 }
 </pre>
 
-* Types will be predefined and provided in the libraries. The purpose of specifying a type is to make sorting easier on the API. Types will be: String, Number
+1. Types will be predefined and provided in the libraries. The purpose of specifying a type is to make sorting easier on the API. Types will be: String, Number
 
-** The point of a formatter is to alter output. Some of these could be provided in the Libraries (such as adding comma's to numbers) but these can also be custom functions the developers create for special fields. 
+2. The point of a formatter is to alter output. Some of these could be provided in the Libraries (such as adding comma's to numbers) but these can also be custom functions the developers create for special fields. 
