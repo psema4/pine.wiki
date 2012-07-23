@@ -1,4 +1,4 @@
-To emulate the Raspberry Pi on OS X, you need a version of QEMU that supports the ARM 1176 instruction set (QEMU version 1.0.1 or above).
+To emulate the Raspberry Pi on OS X, you need a version of QEMU that supports the ARM 1176 instruction set (QEMU version 1.1.0 _exactly_).
 
   * Upgrade Xcode to 4.3 or above.
   * Install the Xcode Command Line Tools (you can do this from within Xcode's "Downloads" preference pane).
@@ -10,3 +10,9 @@ $: cd /usr/local/ # Or wherever you installed Homebrew.
 $: git checkout fadd912 Library/Formula/qemu.rb
 ````
   * Install QEMU: `$: brew install qemu -use-gcc` (Takes about 10 minutes on a MacBook Air)
+
+
+##References:
+
+  * <http://igor.gold.ac.uk/~mas01mjy/wp/?p=95>
+  * <http://www.rpiforum.net/forum/tutorials/article/16-a-raspberry-pi-emulated-environment-on-osx-lion/>
