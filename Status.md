@@ -2,7 +2,7 @@ This page is meant to communicate to the community the status of various compone
 
 ## Platform
 
-Currently investigating Linux options.  Looking into [Arch Linux](http://www.archlinux.org/) and [Linux From Scratch](http://www.linuxfromscratch.org/).
+Currently investigating Linux options.  Looking at customizing [Raspbian](http://www.raspbian.org/).  Looking at using [Hexxeh's Chromium builds](http://hexxeh.net/?p=328117859).
 
 ## Development environment
 
