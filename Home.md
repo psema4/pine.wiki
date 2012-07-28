@@ -21,7 +21,7 @@ Discourse is welcome and encouraged.  __Please direct any discussion to the [Goo
 
   1. Research technical feasibility
   2. Set up development environment
-  3. Emulate software environment on X86 (for easier development)
+  3. Build Pine app for interfacing with games
   4. Run software on Raspberry Pi Hardware
 
 ## 1. Technical Feasibility
@@ -36,4 +36,12 @@ _Outstanding question_:  How will this stack perform on an actual Raspberry Pi? 
 
 ## 2. [Development Environment](https://github.com/jeremyckahn/pine/wiki/Development-Environment)
 
-For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).  Development should be possible on x86 machines running OS X, Windows or Linux.
+For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).  Development should be possible on x86 machines running [OS X](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X), Windows or Linux.
+
+## 3.  Build Pine app for interfacing with games
+
+Still working out [Linux distro questions](https://groups.google.com/forum/#!topic/pine-discuss/bv8bfL4L4E0).
+
+## 4. Running on Hardware
+
+We don't yet have hardware to test on.
