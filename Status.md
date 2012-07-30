@@ -2,7 +2,7 @@ This page is meant to communicate to the community the status of various compone
 
 ## Platform
 
-Currently investigating Linux options.  Looking at customizing [Raspbian](http://www.raspbian.org/).  Looking at using [Hexxeh's Chromium builds](http://hexxeh.net/?p=328117859).
+Chromium and Node have been installed and function properly.
 
 ## Development environment
 
