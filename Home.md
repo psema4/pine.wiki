@@ -34,9 +34,9 @@ Discourse is welcome and encouraged.  __Please direct any discussion to the [Goo
 
 _Outstanding question_:  How will this stack perform on an actual Raspberry Pi?  Can anyone with actual hardware test this?  The Chromium performance is the biggest concern.
 
-## 2. [Development Environment](https://github.com/jeremyckahn/pine/wiki/Development-Environment)
+## 2. Development Environment
 
-Pine will be developed with QEMU.
+Pine will be developed with [QEMU](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X).
 
 ## 3.  Build Pine app for interfacing with games
 
