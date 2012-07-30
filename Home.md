@@ -40,7 +40,7 @@ Pine will be developed with [QEMU](https://github.com/jeremyckahn/pine/wiki/Inst
 
 ## 3.  Build Pine app for interfacing with games
 
-Still working out [Linux distro questions](https://groups.google.com/forum/#!topic/pine-discuss/bv8bfL4L4E0).
+Pine app is in the planning stage.
 
 ## 4. Running on Hardware
 
