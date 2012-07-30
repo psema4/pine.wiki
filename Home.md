@@ -36,7 +36,7 @@ _Outstanding question_:  How will this stack perform on an actual Raspberry Pi? 
 
 ## 2. [Development Environment](https://github.com/jeremyckahn/pine/wiki/Development-Environment)
 
-For sanity, Pine's development workflow will be [optimized for virtual machines](http://dracosoftware.blogspot.com/2012/01/developing-in-virtual-machine.html).  Development should be possible on x86 machines running [OS X](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X), Windows or Linux.
+Pine will be developed with QEMU.
 
 ## 3.  Build Pine app for interfacing with games
 
