@@ -13,7 +13,7 @@ Discourse is welcome and encouraged.  __Please direct any discussion to the [Goo
 ## Technical stack
 
   * [Raspberry Pi](http://www.raspberrypi.org/)
-  * Linux
+  * Linux ([Raspbian](http://www.raspbian.org/))
   * [Google Chromium](http://www.chromium.org/)
   * [NodeJS](http://nodejs.org/)
   
