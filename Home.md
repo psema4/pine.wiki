@@ -28,9 +28,9 @@ Discourse is welcome and encouraged.  __Please direct any discussion to the [Goo
 
   Raspberry Pi runs on ARM architecture, so the stack needs to be compatible with it.
 
-  * __Linux__: Going to first try the [Debian "squeeze"](http://www.raspberrypi.org/downloads) distro recommended on the Raspberry Pi site.  Also going to look at [Raspbian](http://www.raspbian.org/).
-  * __Node__: [Confirmed to run](http://elinux.org/RPi_Programming) on the Raspberry Pi.
-  * __Chromium__: Looks like it [should run](http://myraspberrypiexperience.blogspot.co.uk/p/chromium-browser.html).
+  * __Linux__: We are using [Raspbian](http://www.raspbian.org/).
+  * __Node__: Confirmed to work.
+  * __Chromium__: Confirmed to work.
 
 _Outstanding question_:  How will this stack perform on an actual Raspberry Pi?  Can anyone with actual hardware test this?  The Chromium performance is the biggest concern.
 
