@@ -10,7 +10,7 @@ Pine aims to create a low cost, low complexity platform for gaming.  It will pro
 
 Since we are targeting low cost hardware, games must be optimized for the environment.  The initial goal is to support games with SNES-ish graphical quality.
 
-A Pine-powered computer should be able to plug into a TV and work with standard USB input devices.  Users should not have to deal with desktops or file systems.  Pine should provide an ideal platform for educational software for all ages.
+A Pine-powered computer should be able to plug into a TV and work with standard USB input devices.  Users should not have to deal with desktops or file systems.  Pine's target is __educational__ and __independent__ gaming.  A focus on mainstream gaming may come later.
 
 If a revenue model becomes necessary to enable continued development and network upkeep, it will be considered.  However, this is _not_ meant to be a for-profit project.
 
