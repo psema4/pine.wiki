@@ -16,32 +16,3 @@ Discourse is welcome and encouraged.  __Please direct any discussion to the [Goo
   * Linux ([Raspbian](http://www.raspbian.org/))
   * [Google Chromium](http://www.chromium.org/)
   * [NodeJS](http://nodejs.org/)
-  
-## Plan
-
-  1. Research technical feasibility
-  2. Set up development environment
-  3. Build Pine app for interfacing with games
-  4. Run software on Raspberry Pi Hardware
-
-## 1. Technical Feasibility
-
-  Raspberry Pi runs on ARM architecture, so the stack needs to be compatible with it.
-
-  * __Linux__: We are using [Raspbian](http://www.raspbian.org/).
-  * __Node__: Confirmed to work.
-  * __Chromium__: Confirmed to work.
-
-_Outstanding question_:  How will this stack perform on an actual Raspberry Pi?  Can anyone with actual hardware test this?  The Chromium performance is the biggest concern.
-
-## 2. Development Environment
-
-Pine will be developed with [QEMU](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X).
-
-## 3.  Build Pine app for interfacing with games
-
-Pine app is in the planning stage.
-
-## 4. Running on Hardware
-
-We don't yet have hardware to test on.
