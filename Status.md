@@ -6,7 +6,7 @@ Chromium and Node have been installed and function properly.
 
 ## Development environment
 
-[Successfully emulating Raspberry Pi environments on OS X](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X).
+[Successfully emulating Raspberry Pi environments on OS X](https://github.com/jeremyckahn/pine/wiki/Installing-QEMU-on-OS-X).  [Successfully running Pine OS on Raspberry Pi hardware](https://github.com/jeremyckahn/pine/tree/master/auto-pine).
 
 ## Ecosystem
 
