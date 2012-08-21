@@ -1,6 +1,6 @@
 This page contains an overview of the Pine JavaScript framework.
 
-Since Pine will have a JavaScript-based client and server, it needs a framework that addresses its unique needs.  The framework that powers the local server and the client will share the same source, but there can be custom binaries for each if we need them.  The functionality this framework needs to provide:
+Since Pine will have a JavaScript-based client and server, it needs a framework that addresses its unique needs.  The framework that powers the local server and the client will share the same source, but there can be custom binaries for each if we need them.  The code for this framework lives [here](https://github.com/jeremyckahn/pine/blob/master/api/pine.input.js).  The functionality this framework needs to provide:
 
   * Input
   * Graphics
