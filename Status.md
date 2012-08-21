@@ -2,7 +2,12 @@ This page is meant to communicate to the community the status of various compone
 
 ## Platform
 
-Chromium and Node have been installed and function properly.
+  * Chromium and Node have been installed and function properly.
+
+## Client app
+
+  * Basic menu system and navigation works
+  * Basic iframe sandboxing and input proxying works
 
 ## Development environment
 
