@@ -2,11 +2,16 @@ This page contains an overview of the Pine JavaScript framework.
 
 Since Pine will have a JavaScript-based client and server, it needs a framework that addresses its unique needs.  The framework that powers the local server and the client will share the same source, but there can be custom binaries for each if we need them.  The functionality this framework needs to provide:
 
+  * Input
   * Graphics
   * Memory management
   * Client-server socket communication
   * Server asset management
   * Client asset management
+
+## Input
+
+Since games are safely sandboxed in iframes, all input is proxied via the Pine app.
 
 ## Graphics
 
