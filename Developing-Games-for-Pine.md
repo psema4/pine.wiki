@@ -10,4 +10,35 @@ Games will receive no direct input from the user - everything is proxied from Pi
 window.input = new window.pine.Input();
 ````
 
-Documentation on this Object is forthcoming.
+If you want to develop and test your game outside of the Pine sandbox, you will need to bind keyboard event handlers to the `window` like you would in a typical environment.  A simple shim for to allow you to easily develop in both environments:
+
+````javascript
+if (!pine.env.isSandboxed) {
+  docEl.addEventListener('keydown', function (evt) {
+    input.keydown(evt.which);
+  });
+  docEl.addEventListener('keyup', function (evt) {
+    input.keyup(evt.which);
+  });
+}
+````
+
+The API for `pine.Input` is meant to be as simple as possible.  This allows for the greatest amount of flexibility and minimal overhead.  Bind to `window.input` like so:
+
+````javascript
+input.onKeydown(function (keycode) {
+  console.log('keydown: ' + keycode);
+});
+
+input.onKeyup(function (keycode) {
+  console.log('keyup: ' + keycode);
+});
+````
+
+`keycode` is a number.  If you need to trigger an input, you can:
+
+````javascript
+var keyToTrigger = 5;
+input.keydown(keyToTrigger);
+input.keyup(keyToTrigger);
+````
