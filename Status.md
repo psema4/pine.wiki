@@ -7,7 +7,6 @@ This page is meant to communicate to the community the status of various compone
 ## Client app
 
   * Basic menu system and navigation works
-  * Basic iframe sandboxing and input proxying works
 
 ## Development environment
 
