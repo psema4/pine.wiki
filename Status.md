@@ -2,11 +2,13 @@ This page is meant to communicate to the community the status of various compone
 
 ## Platform
 
-  * Chromium and Node have been installed and function properly.
+  * Chromium and Node have been installed and function properly
+  * Key event daemon that can restart the Chrome process (ensuring the user can return to the home screen) works
 
 ## Client app
 
   * Basic menu system and navigation works
+  * Currently working on a gamepad-friendly virtual keyboard for text input
 
 ## Development environment
 
