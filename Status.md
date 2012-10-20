@@ -7,8 +7,8 @@ This page is meant to communicate to the community the status of various compone
 
 ## Client app
 
-  * Basic menu system and navigation works
-  * Currently working on a gamepad-friendly virtual keyboard for text input
+  * Menu system and navigation works
+  * [Built a virtual keyboard widget for keyboard-less text input](http://jeremyckahn.github.com/pine/ui/js/lib/test/test.keyboard.html).
 
 ## Development environment
 
