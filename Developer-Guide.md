@@ -1,14 +1,13 @@
 If you'd like to work on the Pine App or test games you are building for Pine, follow this guide.  Assumes a Mac or Linux environment with [Node](http://nodejs.org/) installed.
 
   1. `$: git clone https://github.com/jeremyckahn/pine.git`
-  2. `$: cd pine`
+  2. `$: cd pine/ui`
   3. `$: npm install`
 
-Now you'll want to fire up the dev server.  It's just a little Node server.
+Now you'll want to fire up the dev server.  It's just a little Node server.  In the `ui` directory:
 
-  1. `$: cd ui`
-  2. `$: node dev-server.js`
-  3. In Chrome, navigate to localhost:5000.  You are now looking at the Pine app.
+  1. `$: node dev-server.js`
+  2. In Chrome, navigate to localhost:5000.  You are now looking at the Pine app.
 
 ## Adding a gamepad mapping
 
