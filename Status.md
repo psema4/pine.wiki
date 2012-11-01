@@ -9,6 +9,7 @@ This page is meant to communicate to the community the status of various compone
 
   * Menu system and navigation works
   * [Built a virtual keyboard widget for keyboard-less text input](http://jeremyckahn.github.com/pine/ui/js/lib/test/test.keyboard.html).
+  * App is fully navigable via a gamepad.
 
 ## Development environment
 
