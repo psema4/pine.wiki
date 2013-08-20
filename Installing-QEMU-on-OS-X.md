@@ -18,7 +18,7 @@ $: brew install https://raw.github.com/Homebrew/homebrew-dupes/master/apple-gcc4
   * Install QEMU (Takes about 10 minutes on a MacBook Air)
 
 ````
-$: brew install qemu --use-gcc
+$: brew install qemu --env=std --use-gcc
 ````
 
   * To test QEMU, you need an RPi disk image and Linux kernel image (or roll your own if you are so bold).  This can be tested with the binaries [here](http://www.cnx-software.com/2011/10/18/using-raspberry-pi-as-an-internet-kiosk/), but here are the links for convenience:
@@ -37,3 +37,4 @@ $: qemu-system-arm -M versatilepb -cpu arm1176 -m 256 -hda rootfs.ext2 -kernel z
 
   * <http://igor.gold.ac.uk/~mas01mjy/wp/?p=95>
   * <http://www.rpiforum.net/forum/tutorials/article/16-a-raspberry-pi-emulated-environment-on-osx-lion/>
+  * <https://github.com/mxcl/homebrew/issues/19904>
