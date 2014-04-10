@@ -24,10 +24,10 @@ $: brew install qemu --env=std --cc=gcc-4.2
   * To test QEMU, you need an RPi disk image and Linux kernel image (or roll your own if you are so bold).  This can be tested with the binaries [here](http://www.cnx-software.com/2011/10/18/using-raspberry-pi-as-an-internet-kiosk/), but here are the links for convenience:
     * [zImage](http://dl.dropbox.com/u/45842273/zImage)
     * [rootfs.ext2](http://dl.dropbox.com/u/45842273/rootfs-chromium.ext2.gz)
-  * Put those files in a directory and boot them with:
+  * Put those files in a directory (unzipped) and boot them with:
 
 ````
-$: qemu-system-arm -M versatilepb -cpu arm1176 -m 256 -hda rootfs.ext2 -kernel zImage -append "root=/dev/sda" -serial stdio
+$: qemu-system-arm -M versatilepb -cpu arm1176 -m 256 -hda rootfs-chromium.ext2 -kernel zImage -append "root=/dev/sda" -serial stdio
 ````
 
   * Login as "guest" with password "guest".
