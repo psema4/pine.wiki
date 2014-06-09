@@ -15,6 +15,12 @@ $: git checkout 2b7b4b3 Library/Formula/qemu.rb
 $: brew install https://raw.github.com/Homebrew/homebrew-dupes/master/apple-gcc42.rb
 ````
 
+  * QEMU also depends on pkg-config.  Install it like so:
+
+````
+$: brew install pkg-config
+````
+
   * Install QEMU (Takes about 10 minutes on a MacBook Air)
 
 ````
